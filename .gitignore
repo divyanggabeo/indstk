@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# IndStk Specific
+indstk.db
+nse_tickers.csv
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
